@@ -7,9 +7,9 @@ export const {
   signIn,
   signOut,
 } = NextAuth({
-  session: {
-    strategy: "jwt",
-  },
+  // session: {
+  //   strategy: "jwt",
+  // },
 
   providers: [
     GoogleProvider({
@@ -18,5 +18,5 @@ export const {
     }),
   ],
   secret: process.env.AUTH_SECRET,
-  debug: true,
+  // debug: true,
 });
