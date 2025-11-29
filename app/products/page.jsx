@@ -243,7 +243,7 @@ const allProducts = [
     description: "High-quality drone with 4K camera for aerial photography.",
     price: 799,
     image:
-      "https://images.unsplash.com/photo-1508614589041-895b88991e3c?w=600&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1676416739675-6ebc9a7c8b34?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8RHJvbmUlMjA0S3xlbnwwfHwwfHx8MA%3D%3D",
     category: "Drones",
     brand: "SkyView",
     stock: 30,
@@ -275,7 +275,7 @@ const allProducts = [
     description: "Track steps, sleep, and workouts with ease.",
     price: 150,
     image:
-      "https://images.unsplash.com/photo-1598971639058-3f7b7e0f6b8b?w=600&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Rml0bmVzcyUyMFRyYWNrZXJ8ZW58MHx8MHx8fDA%3D",
     category: "Wearables",
     brand: "FitLife",
     stock: 200,
@@ -329,7 +329,7 @@ const allProducts = [
     description: "Control all your smart devices with one hub.",
     price: 180,
     image:
-      "https://images.unsplash.com/photo-1581091870686-3b5de0f3d0a4?w=600&auto=format&fit=crop&q=60",
+      "https://plus.unsplash.com/premium_photo-1716824502184-f5f8816ed2ca?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8U21hcnQlMjBIb21lJTIwSHVifGVufDB8fDB8fHww",
     category: "Smart Home",
     brand: "HomeEase",
     stock: 110,
@@ -355,7 +355,7 @@ const allProducts = [
     description: "Immersive VR experience for gaming and media.",
     price: 499,
     image:
-      "https://images.unsplash.com/photo-1628277315209-c3f3d39ac49e?w=600&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1657734240334-b13dfc3f6c91?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fFZSJTIwSGVhZHNldHxlbnwwfHwwfHx8MA%3D%3D",
     category: "VR",
     brand: "ImmersiTech",
     stock: 40,
@@ -381,7 +381,7 @@ const allProducts = [
     description: "Ultra-fast SSD for quick boot and load times.",
     price: 150,
     image:
-      "https://images.unsplash.com/photo-1587202372775-98983f5cb1bb?w=600&auto=format&fit=crop&q=60",
+      "https://media.istockphoto.com/id/186360824/photo/1tb-ssd-drive.webp?a=1&b=1&s=612x612&w=0&k=20&c=MaVVFFuLSCNqS2_jPjKlkmV0m8R4yl9Fp6chtsiVkvo=",
     category: "Storage",
     brand: "SpeedDrive",
     stock: 300,
@@ -408,7 +408,7 @@ const allProducts = [
     description: "Capture adventures in stunning 4K.",
     price: 300,
     image:
-      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1677172954692-90cf8bdc91e6?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8QWN0aW9uJTIwQ2FtZXJhfGVufDB8fDB8fHww",
     category: "Cameras",
     brand: "AdventureCam",
     stock: 90,
@@ -434,7 +434,7 @@ const allProducts = [
     description: "Compact earbuds with crystal-clear sound.",
     price: 120,
     image:
-      "https://images.unsplash.com/photo-1606813902915-10b8b6d4ef3f?w=600&auto=format&fit=crop&q=60",
+      "https://images.unsplash.com/photo-1591053438797-c3f868541406?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8V2lyZWxlc3MlMjBFYXJidWR8ZW58MHx8MHx8fDA%3D",
     category: "Audio",
     brand: "SoundBeats",
     stock: 180,
